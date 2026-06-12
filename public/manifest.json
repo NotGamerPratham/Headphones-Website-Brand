@@ -1,0 +1,16 @@
+{
+  "name": "Sonic Elite",
+  "short_name": "Sonic",
+  "description": "Premium wireless headphones with Spatial Audio and adaptive ANC",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "any",
+      "type": "image/x-icon"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+import { Testimonial } from "@/types";
+
+export const testimonials: Testimonial[] = [
+  {
+    id: "t1",
+    name: "Elena Voss",
+    role: "Recording Engineer",
+    avatar: "",
+    content: "The Sonic Elite Pro has completely transformed my mixing workflow. The spatial accuracy is unparalleled — I'm hearing details in tracks I've worked on for years that were previously buried. Worth every penny.",
+    rating: 5,
+    product: "Sonic Elite Pro",
+  },
+  {
+    id: "t2",
+    name: "Marcus Chen",
+    role: "Tech Reviewer",
+    avatar: "",
+    content: "I've tested every flagship headphone on the market. The Elite Pro's ANC is nothing short of miraculous — it turns a noisy subway car into an isolation booth. The build quality rivals headphones three times the price.",
+    rating: 5,
+    product: "Sonic Elite Pro",
+  },
+  {
+    id: "t3",
+    name: "Sarah Mitchell",
+    role: "Music Producer",
+    avatar: "",
+    content: "As someone who spends 12+ hours in headphones daily, comfort was my primary concern. The Elite Pro disappears on your head. Combined with the planar magnetic drivers in the Air model, I've found my endgame.",
+    rating: 5,
+    product: "Sonic Elite Air",
+  },
+  {
+    id: "t4",
+    name: "James Okonkwo",
+    role: "Sound Designer",
+    avatar: "",
+    content: "The spatial audio with head tracking is genuinely game-changing for film scoring. Being able to precisely place instruments in a 3D space while hearing exactly how it translates to surround is incredible.",
+    rating: 5,
+    product: "Sonic Elite Pro",
+  },
+  {
+    id: "t5",
+    name: "Aiko Tanaka",
+    role: "Classical Pianist",
+    avatar: "",
+    content: "The clarity across the frequency spectrum is breathtaking. The beryllium drivers render piano harmonics with a realism I've only heard from electrostatic systems. Bravo.",
+    rating: 4,
+    product: "Sonic Elite Pro",
+  },
+  {
+    id: "t6",
+    name: "David Park",
+    role: "Podcast Host",
+    avatar: "",
+    content: "The microphone quality alone is worth the investment. My co-host thought I'd upgraded my studio — nope, just the Elite Pro's beamforming array. Crystal clear, even from coffee shops.",
+    rating: 5,
+    product: "Sonic Elite Pro",
+  },
+];
